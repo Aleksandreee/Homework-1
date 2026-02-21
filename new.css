@@ -1,0 +1,35 @@
+.children {
+  color: black;
+}
+.childrenss {
+  color: blue;
+}
+.childrensss {
+  color: green;
+}
+
+.Beautiful {
+  color: black;
+  font-style: italic;
+  text-align: center;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.internetWeb {
+  color: black;
+  text-align: center;
+  font-weight: 700;
+}
+body {
+  background-color: peachpuff;
+}
+
+.Second {
+  color: chocolate;
+  text-align: center;
+  font-weight: 700;
+}
+.Rename {
+  background-color: rgb(168, 138, 175);
+}
